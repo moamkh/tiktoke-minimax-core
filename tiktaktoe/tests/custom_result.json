@@ -1,0 +1,204 @@
+{
+  "winner": "Smartest",
+  "winner_symbol": "X",
+  "draw": false,
+  "board_size": 3,
+  "steps": [
+    {
+      "turn": 1,
+      "player": "Smartest",
+      "symbol": "X",
+      "move": {
+        "row": 1,
+        "col": 1
+      },
+      "board_after_move": [
+        [
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "-",
+          "X",
+          "-"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 260.0,
+      "duration_ms": 1.753399963490665
+    },
+    {
+      "turn": 2,
+      "player": "Dumb",
+      "symbol": "O",
+      "move": {
+        "row": 0,
+        "col": 0
+      },
+      "board_after_move": [
+        [
+          "O",
+          "-",
+          "-"
+        ],
+        [
+          "-",
+          "X",
+          "-"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 0.0,
+      "duration_ms": 0.47560001257807016
+    },
+    {
+      "turn": 3,
+      "player": "Smartest",
+      "symbol": "X",
+      "move": {
+        "row": 0,
+        "col": 1
+      },
+      "board_after_move": [
+        [
+          "O",
+          "X",
+          "-"
+        ],
+        [
+          "-",
+          "X",
+          "-"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 259.0,
+      "duration_ms": 1.248299959115684
+    },
+    {
+      "turn": 4,
+      "player": "Dumb",
+      "symbol": "O",
+      "move": {
+        "row": 0,
+        "col": 2
+      },
+      "board_after_move": [
+        [
+          "O",
+          "X",
+          "O"
+        ],
+        [
+          "-",
+          "X",
+          "-"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 0.0,
+      "duration_ms": 0.2775000175461173
+    },
+    {
+      "turn": 5,
+      "player": "Smartest",
+      "symbol": "X",
+      "move": {
+        "row": 2,
+        "col": 0
+      },
+      "board_after_move": [
+        [
+          "O",
+          "X",
+          "O"
+        ],
+        [
+          "-",
+          "X",
+          "-"
+        ],
+        [
+          "X",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 233.0,
+      "duration_ms": 0.5523000145331025
+    },
+    {
+      "turn": 6,
+      "player": "Dumb",
+      "symbol": "O",
+      "move": {
+        "row": 1,
+        "col": 0
+      },
+      "board_after_move": [
+        [
+          "O",
+          "X",
+          "O"
+        ],
+        [
+          "O",
+          "X",
+          "-"
+        ],
+        [
+          "X",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 0.0,
+      "duration_ms": 0.1140000531449914
+    },
+    {
+      "turn": 7,
+      "player": "Smartest",
+      "symbol": "X",
+      "move": {
+        "row": 2,
+        "col": 1
+      },
+      "board_after_move": [
+        [
+          "O",
+          "X",
+          "O"
+        ],
+        [
+          "O",
+          "X",
+          "-"
+        ],
+        [
+          "X",
+          "X",
+          "-"
+        ]
+      ],
+      "score": 259.0,
+      "duration_ms": 0.076299998909235
+    }
+  ]
+}

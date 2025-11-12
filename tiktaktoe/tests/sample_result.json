@@ -1,0 +1,260 @@
+{
+  "winner": null,
+  "winner_symbol": null,
+  "draw": true,
+  "board_size": 3,
+  "steps": [
+    {
+      "turn": 1,
+      "player": "Aggressive X",
+      "symbol": "X",
+      "move": {
+        "row": 1,
+        "col": 1
+      },
+      "board_after_move": [
+        [
+          "-",
+          "-",
+          "-"
+        ],
+        [
+          "-",
+          "X",
+          "-"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 650.0,
+      "duration_ms": 1.8034001113846898
+    },
+    {
+      "turn": 2,
+      "player": "Positional O",
+      "symbol": "O",
+      "move": {
+        "row": 0,
+        "col": 0
+      },
+      "board_after_move": [
+        [
+          "O",
+          "-",
+          "-"
+        ],
+        [
+          "-",
+          "X",
+          "-"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 1.0,
+      "duration_ms": 1.004299963824451
+    },
+    {
+      "turn": 3,
+      "player": "Aggressive X",
+      "symbol": "X",
+      "move": {
+        "row": 1,
+        "col": 2
+      },
+      "board_after_move": [
+        [
+          "O",
+          "-",
+          "-"
+        ],
+        [
+          "-",
+          "X",
+          "X"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 650.0,
+      "duration_ms": 1.6380000161007047
+    },
+    {
+      "turn": 4,
+      "player": "Positional O",
+      "symbol": "O",
+      "move": {
+        "row": 1,
+        "col": 0
+      },
+      "board_after_move": [
+        [
+          "O",
+          "-",
+          "-"
+        ],
+        [
+          "O",
+          "X",
+          "X"
+        ],
+        [
+          "-",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 1.0,
+      "duration_ms": 0.8233999833464622
+    },
+    {
+      "turn": 5,
+      "player": "Aggressive X",
+      "symbol": "X",
+      "move": {
+        "row": 2,
+        "col": 0
+      },
+      "board_after_move": [
+        [
+          "O",
+          "-",
+          "-"
+        ],
+        [
+          "O",
+          "X",
+          "X"
+        ],
+        [
+          "X",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 350.0,
+      "duration_ms": 0.5392000311985612
+    },
+    {
+      "turn": 6,
+      "player": "Positional O",
+      "symbol": "O",
+      "move": {
+        "row": 0,
+        "col": 2
+      },
+      "board_after_move": [
+        [
+          "O",
+          "-",
+          "O"
+        ],
+        [
+          "O",
+          "X",
+          "X"
+        ],
+        [
+          "X",
+          "-",
+          "-"
+        ]
+      ],
+      "score": -1.0,
+      "duration_ms": 0.19289995543658733
+    },
+    {
+      "turn": 7,
+      "player": "Aggressive X",
+      "symbol": "X",
+      "move": {
+        "row": 0,
+        "col": 1
+      },
+      "board_after_move": [
+        [
+          "O",
+          "X",
+          "O"
+        ],
+        [
+          "O",
+          "X",
+          "X"
+        ],
+        [
+          "X",
+          "-",
+          "-"
+        ]
+      ],
+      "score": 154.0,
+      "duration_ms": 0.0879999715834856
+    },
+    {
+      "turn": 8,
+      "player": "Positional O",
+      "symbol": "O",
+      "move": {
+        "row": 2,
+        "col": 1
+      },
+      "board_after_move": [
+        [
+          "O",
+          "X",
+          "O"
+        ],
+        [
+          "O",
+          "X",
+          "X"
+        ],
+        [
+          "X",
+          "O",
+          "-"
+        ]
+      ],
+      "score": -6.0,
+      "duration_ms": 0.04339998122304678
+    },
+    {
+      "turn": 9,
+      "player": "Aggressive X",
+      "symbol": "X",
+      "move": {
+        "row": 2,
+        "col": 2
+      },
+      "board_after_move": [
+        [
+          "O",
+          "X",
+          "O"
+        ],
+        [
+          "O",
+          "X",
+          "X"
+        ],
+        [
+          "X",
+          "O",
+          "X"
+        ]
+      ],
+      "score": 154.0,
+      "duration_ms": 0.022300053387880325
+    }
+  ]
+}
